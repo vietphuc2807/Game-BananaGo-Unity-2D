@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - Monkey
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Logo Game
+  - Popup
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Monkey
+    uniqueID: 62452135
+    locked: 0
+  - name: UI
+    uniqueID: 455399885
+    locked: 0
+  - name: .
+    uniqueID: 847167353
+    locked: 0
+  - name: New Layer 4
+    uniqueID: 204579805
+    locked: 0
+  - name: New Layer 5
+    uniqueID: 1556481885
+    locked: 0
+  - name: New Layer 6
+    uniqueID: 2907424901
+    locked: 0
+  - name: New Layer 7
+    uniqueID: 37866269
+    locked: 0
+  - name: Popup
+    uniqueID: 3173229327
+    locked: 0
+  m_RenderingLayers:
+  - Default
